@@ -1,0 +1,30 @@
+import numpy as np
+arr = np.array([10, 20, 30, 40, 50, 60, 70, 80])
+print("Original Array:")
+print(arr)
+print("\nFirst Element:", arr[0])
+print("Fourth Element:", arr[3])
+print("Last Element:", arr[-1])
+print("\nElements from index 2 to 5:")
+print(arr[2:6])
+matrix = np.array([
+    [10, 20, 30],
+    [40, 50, 60],
+    [70, 80, 90]
+])
+print("\nTwo-Dimensional Array:")
+print(matrix)
+print("\nFirst Row:")
+print(matrix[0])
+print("\nSecond Row:")
+print(matrix[1])
+print("\nFirst Column:")
+print(matrix[:, 0])
+print("\nSecond Column:")
+print(matrix[:, 1])
+numbers = np.array([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12])
+reshaped = numbers.reshape(3, 4)
+print("\nOriginal Array:")
+print(numbers)
+print("\nReshaped Array:")
+print(reshaped)
